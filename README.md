@@ -6,7 +6,7 @@ This catalogue organizes the public research of **ProMOX** — Process Modelling
 
 ## Research areas
 
-- [Modelling](modelling/) — mathematical descriptions of reactions and unit operations
+- [Modelling](modelling/) — kinetic, physics-based and machine learning models across molecular, reactor and process scales
 - [Optimization](optimization/) — operating decisions under process constraints
 - [Control](control/) — feedback and disturbance response
 - [Simulation](simulation/) — computational studies of process behaviour
