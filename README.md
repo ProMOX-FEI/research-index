@@ -1,12 +1,16 @@
 # ProMOX research index
 
-This repository is a catalogue of research projects associated with ProMOX — Process Modelling, Optimization, Control and Simulation — at FEI University Center, Brazil.
+This catalogue organizes the public research of **ProMOX** — Process Modelling, Optimization, Control and Simulation — in the Department of Chemical Engineering at Centro Universitário FEI, Brazil.
+
+[Group website](https://promox-fei.github.io/) · [Site em português](https://promox-fei.github.io/?lang=pt) · [GitHub organization](https://github.com/ProMOX-FEI)
 
 ## Research areas
 
-- [Modelling](modelling/)
-- [Optimization](optimization/)
-- [Control](control/)
-- [Simulation](simulation/)
+- [Modelling](modelling/) — mathematical descriptions of reactions and unit operations
+- [Optimization](optimization/) — operating decisions under process constraints
+- [Control](control/) — feedback and disturbance response
+- [Simulation](simulation/) — computational studies of process behaviour
 
-The catalogue is ready for entries. Add a project to the most relevant area when its title, description and appropriate links are available. A project may be listed in more than one area where useful.
+## Adding a project
+
+List each public project under its principal research area. Include the title, a brief account of the research question, a link to the public repository and the associated publication or DOI when available. Cross-reference other areas where relevant.
